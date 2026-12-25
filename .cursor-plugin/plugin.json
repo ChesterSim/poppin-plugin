@@ -1,12 +1,16 @@
 {
   "name": "poppin",
+  "displayName": "Poppin",
   "version": "1.0.0",
+  "minClientVersions": { "cursor": "3.13.0" },
   "description": "Events happening in Singapore: what's on near a place and time, and what's new since a last check. Read-only, no sign-in.",
-  "author": { "name": "Poppin" },
+  "author": { "name": "Poppin", "email": "hello@poppin.sg" },
   "homepage": "https://poppin.sg",
   "repository": "https://github.com/ChesterSim/poppin-plugin",
   "license": "MIT",
   "keywords": ["events", "singapore", "things to do", "whats on", "weekend", "family", "concerts", "workshops"],
+  "category": "integrations",
+  "tags": ["poppin", "events", "singapore", "mcp"],
   "logo": "assets/logo.svg",
   "mcpServers": "mcp.json"
 }
